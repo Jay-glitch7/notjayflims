@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #fbf8ee;
+  }
+
+  body {
+    background-color: #fbf8ee;
+    color: #ad3538;
+    overflow-x: hidden;
+  }
+}
+
+/* Lenis Smooth Scroll Library Styling */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+.font-fredoka {
+  font-family: 'Fredoka', sans-serif;
+}
+
+.font-pixel {
+  font-family: 'Silkscreen', monospace;
+}
+
+.font-sans-clean {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Notebook Graph Paper Grid Background */
+.bg-grid-notebook {
+  background-color: #fbf8ee;
+  background-image: 
+    linear-gradient(to right, rgba(173, 53, 56, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(173, 53, 56, 0.08) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Red Grid Background for About Section */
+.bg-grid-red {
+  background-color: #c93b43;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.image-pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(-6deg); }
+  50% { transform: translateY(-10px) rotate(-3deg); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0px) rotate(8deg); }
+  50% { transform: translateY(-12px) rotate(12deg); }
+}
+
+.animate-float-ae {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.animate-float-pr {
+  animation: floatReverse 6s ease-in-out infinite;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fbf8ee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ad3538;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #872124;
+}
+
+

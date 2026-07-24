@@ -1,0 +1,6 @@
+{
+  "name": "Jay — Video Editor",
+  "description": "Video Editor for Content Creators (Karl Jacobs, Quackity, Sapnap & more). Official portfolio of Jay (jayfilms).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
